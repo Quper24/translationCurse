@@ -96,7 +96,7 @@
 
 	// after тоже будет в консоль выводить, но она может
 	// сообщать что функция завершилась
-	const after = (res) => {
+	const after = res => {
 		console.dir({
 			after: res
 		});
@@ -246,10 +246,10 @@
 	const foo2 = timeout(4000, foo);
 
 	setTimeout(() => {
-		foo1('первая', (arg) => {
+		foo1('первая', arg => {
 			console.log('callback:' + arg);
 		});
-		foo2('вторая', (arg) => {
+		foo2('вторая', arg => {
 			console.log('callback:' + arg);
 		});
 	}, 1500);

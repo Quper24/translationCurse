@@ -25,14 +25,14 @@
 { //callback
 
 	const foo = function(data, callback) {
-		if (typeof (data) === 'string') {
+		if (typeof(data) === 'string') {
 			callback(data, 'строка');
 		} else {
 			callback(data, "не строка");
 		}
 	};
 
-	foo(123, function(data, res) {
+	foo(123, (data, res) => {
 		console.log(data, res);
 	});
 
@@ -190,7 +190,7 @@
 
 	const eacher = function(arr, callback) {
 		let count = 0;
-		const timer = setInterval(function() {
+		const timer = setInterval(() => {
 			callback(arr[count++]);
 			if (count >= arr.length) clearInterval(timer);
 		}, 0);
