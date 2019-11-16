@@ -1,7 +1,6 @@
 'use strict';
 // Работа с данными
 
-
 const getData = cb => {
 	const request = new XMLHttpRequest();
 	request.open('GET', './dbHeroes.json');
