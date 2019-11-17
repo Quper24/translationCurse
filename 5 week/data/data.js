@@ -63,8 +63,6 @@ const getData = cb => {
 	};
 
 
-
-
 	const metaDate = {
 		hero: ['name'],
 		nationality: ['citizenship', city => (city ? city.toUpperCase() : 'no data')],
@@ -86,8 +84,8 @@ const getData = cb => {
 		return obj => keys.reduce((newObj, key) => { // у нас теперь внутри reduce еще один reduce
 			newObj[key] = meta[key].reduce((val, fn, i) => (i ? fn(val) : obj[fn]), null);
 			// во первой итерации в val передаем null, i будет равна 0 и тернарный оператор первый вызов будет false
-            // в объект у нас попадет первый элемент массива из объекта metaDate
-            // в первом массиве у нас ничего нет
+			// в объект у нас попадет первый элемент массива из объекта metaDate
+			// в первом массиве у нас ничего нет
 			return newObj; // возвращается новый объект и запускаеться снова reduce где первым элементом уже будет newObj
 			//второй ключ имеет массив с двумя элементами имя которое мы должны взять из старого объекта и функция
 			// при первой итерации возьметься значение и будет положено в новый объект,
@@ -119,7 +117,7 @@ const getData = cb => {
 	const projection = meta => src => meta.reduce(
 		(newObj, [name, fn = id, field = name]) => {
 			newObj[name] = fn(src[field]);
-			return  newObj
+			return newObj;
 		}, {});
 
 
