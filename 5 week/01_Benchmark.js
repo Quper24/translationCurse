@@ -6,8 +6,8 @@
 
 const test = () => {
 	const a = [];
-	for (let i = 0; i < 1000000; i++) {
-		a.push((i + i * 2).toString());
+	for (let i = 0; i < 10000000; i++) {
+		a.push(parseInt((Math.sqrt(i + i * 2 ** 2)).toString()));
 	}
 	return a;
 };
