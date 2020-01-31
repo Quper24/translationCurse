@@ -1,5 +1,8 @@
 'use strict';
 
+// https://docs.google.com/document/d/1oaiTd4ulDyRPtpS7JYKVo2OASKcloNg-ovkReMNY6jE/edit#
+
+
 // я вам рассказывал что такое рекурсия в уроке повотрять это не буду
 // это вызов функци внутри себя
 // но есть разные виды рекурсии, вот об этом поговорим

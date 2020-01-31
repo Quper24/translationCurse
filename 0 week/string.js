@@ -1,6 +1,5 @@
 'use strict';
 
-// https://docs.google.com/document/d/1oaiTd4ulDyRPtpS7JYKVo2OASKcloNg-ovkReMNY6jE/edit#
 
 {
 	const str = 'Привет\
@@ -43,7 +42,7 @@
 	console.log(str.repeat(10)); //повторит эту строку столько раз сколько мы укажем
 	console.log(str.trim());
 
-	//в стандарт еще не ввели и решить пока походу не могут что именно ввести =)
+	//в стандарт ввели новые методы =)
 	console.log(str.trimStart());
 	console.log(str.trimEnd());
 
