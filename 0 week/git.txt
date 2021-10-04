@@ -20,9 +20,9 @@ git add -A - добавить все новые файлы в репозитор
 
 git commit -m "Описание коммита"
 
-git push origin master - пуш
+git push origin master - пуш первый раз
 
-можно просто git push написать, в таком случае все улетит в ту ветку где мы находимся
+можно просто git push написать
 
 чтобы создать новую ветку и сразу в неё перейти
 
@@ -85,3 +85,6 @@ git checkout master
 git merge testing03
 
 
+удлить ветку
+git branch -d testing03
+git push origin :testing03

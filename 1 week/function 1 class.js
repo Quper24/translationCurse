@@ -21,7 +21,6 @@
 пример коллбека
 
  */
-
 { //callback
 
 	const foo = function(data, callback) {
@@ -127,15 +126,15 @@
 	foo2(5);
 
 }
-//--------------------- todo
+
 {
 	// иногда надо обернуть функцию для её логирования
 
 	const logger = function(fn) {
-		return function() {
-			const arg = Array.from(arguments);
-			const res = fn.apply(null, arg);
-			console.log('Вызов функции: ' + fn.name + '(' + arg + ')\r' +
+		return function(...args) {
+
+			const res = fn(...args);
+			console.log('Вызов функции: ' + fn.name + '(' + args + ')\r' +
 				'Результат:' + res);
 			return res;
 		};
@@ -152,7 +151,7 @@
 }
 
 // вот такие способы применения функций высшего порядка
-
+//--------------------- todo
 {
 	// еще есть применение как Listener
 	// то есть на каждый элемент массива мы хотим применить какие то действия

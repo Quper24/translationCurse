@@ -7,6 +7,9 @@
 const test = () => {
 	const a = [];
 	for (let i = 0; i < 10000000; i++) {
+		a.push(parseInt(i));
+		a.push(parseInt(i + i * 2));
+		a.push(parseInt((Math.sqrt(i + i * 2 ** 2))));
 		a.push(parseInt((Math.sqrt(i + i * 2 ** 2)).toString()));
 	}
 	return a;
@@ -35,3 +38,5 @@ const end3 = process.hrtime(begin3);
 const diff3 = end3[0] * 1e9 + end3[1];
 const sec3 = diff3 / 1e9;
 console.dir({ length: res3.length, msec: diff3, sec: sec3 });
+
+

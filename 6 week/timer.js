@@ -13,12 +13,25 @@
 	sleep(5000);
 	console.log('Стоп ' + new Date().toLocaleTimeString());
 
-	// эта функция полностью блокирует выполнение кода на 5 секунд
+	// эта функция полностью блокирует выполнение кода на 5 секунд // блокирует EventLoop
 }
 
 {
-	// сегодня вышел урок про промисы
-	// кто еще не посмотрел потом вернитесь пересмотрите, если сейчас будет не понятно
+	// функция sleep возвращает нам промис, и в принципе можем её обработать с помощью then
+
+
+
+	const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+	console.log('Старт then' + new Date().toLocaleTimeString());
+	sleep(3000).then(() => {
+		console.log('Стоп then' + new Date().toLocaleTimeString());
+	});
+
+}
+
+{
+
 
 	const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
@@ -51,15 +64,3 @@
 	})();
 }
 
-
-// функция sleep возвращает нам промис, и в принципе можем её обработать с помощью then
-
-{
-	const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-
-	console.log('Старт then' + new Date().toLocaleTimeString());
-	sleep(3000).then(() => {
-		console.log('Стоп then' + new Date().toLocaleTimeString());
-	});
-
-}

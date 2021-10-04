@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<body>
+
+
+  <script>
+    {
+
+      const readConfig = () => new Promise(resolve => setTimeout(resolve, 3000));
+
+      const init = async () => {
+        const config = await readConfig();
+        console.log(config)
+        return config
+      };
+
+
+    }
+
+  </script>
+</body>
+</html>

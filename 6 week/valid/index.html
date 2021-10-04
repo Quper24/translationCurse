@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="lib/valid.css">
+    <script src="lib/valid.js"></script>
+</head>
+<body>
+
+    <form id="form">
+        <input id="phone" type="text">
+        <input id="email" type="text">
+        <textarea  id="text" cols="30" rows="10"></textarea>
+    </form>
+
+<script>
+  const validForm1 = new Validator({
+	selector: '#form',
+	pattern: {},
+	method: {
+	  'phone': [
+		['notEmpty'],
+		['pattern', 'phone']
+	  ],
+	  'email': [
+		['notEmpty'],
+		['pattern', 'email']
+	  ],
+	  'text': [
+		['notEmpty'],
+		['pattern', 'rustext']
+	  ]
+	}
+  });
+
+  validForm1.init();
+
+
+</script>
+</body>
+</html>

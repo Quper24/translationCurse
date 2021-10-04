@@ -23,12 +23,31 @@ location.search;
 location.hash;
 
 
-history.length; //  - количество переходов которое было пока мы пришли к текущей странице
+history.length; //  - количество переходов которое было пока мы пришли к
+// текущей странице
 
-history.go(-1); //  перемещаемся по истории на количество указанное в скобкаъ
+history.go(-1); //  перемещаемся по истории на количество
+// указанное в скобкаъ
 
 history.back; // вренуться на одну страницу назад
 
+
+navigator.geolocation  //возвращается класс с методами
+
+navigator.geolocation.getCurrentPosition(position => {
+	console.log(position)
+})
+
+/*
+	accuracy точность измеренного положения, выраженная в метрах
+	altitude измеренное значение высоты
+	altitudeAccuracy точность измеренной высоты, выраженная в метрах
+	heading направление, в котором движется устройство. Выражается в градусах
+	(0 = север, восток = 90, юг = 180, запад = 270)
+	latitude измеренное значение широты
+	longitude измеренное значение долготы
+	speed скорость, с которой движется устройство, выраженная в метрах в секунду
+ */
 
 navigator.appName;
 navigator.appCodeName;
@@ -53,7 +72,6 @@ navigator.platform; // - Операционная система
 navigator.product; // - движок
 navigator.language; // - язык
 navigator.onLine; // - true если есть интернет
-
 
 
 /* посмотрим document

@@ -40,30 +40,37 @@
 {
 	//декораторы
 
-	const obj1 = {
-		quantity: 10
-	};
+	const arr = [
+		{
+			name: 'Шорты',
+			quantity: 10,
+		},
+		{
+			name: 'Носки',
+			quantity: 20
+		},
+		{
+			name: 'Тапки'
+		}
+	];
 
-	const obj2 = {
-		quantity: 20
-	};
 
-	const obj3 = {};
+
 
 	const mixinCalcCost = obj => {
 		obj.quantity = obj.quantity || 0;
-		obj.calcCost = price => price * obj.quantity;
+		obj.calcCost = price => {
+			obj.price = price;
+			return price * obj.quantity;
+		};
 	};
 
 	// первое применение
 
-	mixinCalcCost(obj1);
-	console.log(obj1.calcCost(50));
-
-	mixinCalcCost(obj2);
-	console.log(obj2.calcCost(50));
-
-	mixinCalcCost(obj3);
-	console.log(obj3.calcCost(50));
-
+	arr.forEach(mixinCalcCost);
+	console.log(arr);
+	console.log(arr[0].calcCost(50));
+	console.log(arr[1].calcCost(30));
+	console.log(arr[2].calcCost(100));
+	console.log(arr);
 }

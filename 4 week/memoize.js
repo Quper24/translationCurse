@@ -1,4 +1,7 @@
 'use strict';
+
+// старт https://docs.google.com/document/d/12tM3fHiAH--U5GWvzY5STEWB7pwQHpkl3bJgK68MNzg/edit
+
 {
 	const strKey = item => item.toString() + '(' + typeof item + ')';
 	const generateKey = args => args.map(strKey).join(',');
@@ -26,7 +29,7 @@
 		return res;
 	};
 
-	const fooMem = memoize(foo);
+	const fooMecashm = memoize(foo);
 
 	// console.log('первый', fooMem(1, 1000000000));
 	// console.log('промежуточный', fooMem(1, 1000000001));
